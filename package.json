@@ -45,7 +45,7 @@
     "common-tags": "^1.8.2",
     "contentful-cli": "^4.0.14",
     "contentful-import": "^10.6.0",
-    "contentful-management": "^12.21.0",
+    "contentful-management": "^12.21.1",
     "contentful-migration": "^5.1.1",
     "diff": "^9.0.0",
     "enquirer": "^2.4.1",
@@ -65,9 +65,9 @@
   "devDependencies": {
     "@vitest/coverage-v8": "^4.1.12",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.3",
-    "oxlint": "^1.95.0",
-    "vite": "^8.4.0",
+    "lint-staged": "^17.7.0",
+    "oxlint": "^1.96.0",
+    "vite": "^8.4.1",
     "vitest": "^4.1.12"
   },
   "husky": {
