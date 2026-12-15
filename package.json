@@ -37,14 +37,14 @@
     "fmt:check": "oxfmt --check"
   },
   "dependencies": {
-    "@contentful/rich-text-plain-text-renderer": "^17.2.1",
+    "@contentful/rich-text-plain-text-renderer": "^17.2.2",
     "@jungvonmatt/contentful-config": "^5.0.1",
     "ascii-tree": "^0.3.0",
     "cli-progress": "^3.12.0",
     "commander": "^14.0.3",
     "common-tags": "^1.8.2",
-    "contentful-cli": "^4.0.14",
-    "contentful-import": "^10.6.0",
+    "contentful-cli": "^4.0.20",
+    "contentful-import": "^10.6.3",
     "contentful-management": "^12.21.1",
     "contentful-migration": "^5.1.1",
     "diff": "^9.0.0",
@@ -66,8 +66,8 @@
     "@vitest/coverage-v8": "^4.1.12",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
-    "oxlint": "^1.96.0",
-    "vite": "^8.4.1",
+    "oxlint": "^1.98.0",
+    "vite": "^8.4.4",
     "vitest": "^4.1.12"
   },
   "husky": {
