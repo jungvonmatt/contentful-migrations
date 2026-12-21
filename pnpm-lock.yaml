@@ -37,11 +37,11 @@ importers:
         specifier: ^4.0.20
         version: 4.0.20(@types/node@25.6.0)(enquirer@2.4.1)
       contentful-import:
-        specifier: ^10.6.3
-        version: 10.6.3
+        specifier: ^10.6.6
+        version: 10.6.6
       contentful-management:
-        specifier: ^12.21.1
-        version: 12.21.1
+        specifier: ^12.21.3
+        version: 12.21.3
       contentful-migration:
         specifier: ^5.1.1
         version: 5.1.1(@types/node@25.6.0)(enquirer@2.4.1)
@@ -95,8 +95,8 @@ importers:
         specifier: ^9.1.7
         version: 9.1.7
       lint-staged:
-        specifier: ^17.7.0
-        version: 17.7.0
+        specifier: ^17.7.1
+        version: 17.7.1
       oxlint:
         specifier: ^1.98.0
         version: 1.98.0
@@ -1152,9 +1152,9 @@ packages:
     resolution: {integrity: sha512-+xye3iE3yeOMKmLQXrpAkRyg0pwvOVz4TpgWXWQUl2FWCRAH/cLHtS4UDR3WYUTp4fKpkeWIu2tZYy6h7f9MGA==}
     engines: {node: '>=22'}
 
-  contentful-batch-libs@9.7.0:
-    resolution: {integrity: sha512-nNAycOJIvo2arHbXIgsF1I8xXXJtnTooGJaHwfamFeuXbyp1q5NlNbHYGqWVR5vQjLJsuk48VExLbpa26T9C9g==}
-    engines: {node: '>=18'}
+  contentful-batch-libs@13.0.1:
+    resolution: {integrity: sha512-+4V4S9tYFOJ5TnF00hk2ln/knJvPNwpqqxgmO23fc9foN1LcOhs0WC1Ime77mPjF/vT2xawRIN9GAaQ/Fklxxg==}
+    engines: {node: '>=22'}
 
   contentful-cli@4.0.20:
     resolution: {integrity: sha512-LNw3/SEGTcgGv0qbkBH3SS1p1doMtbolfSo/ABYxy6Ilq8bqrO4nMhEnFY7BINTf6MeoZbz8GOFKIa5SuA3AJw==}
@@ -1169,8 +1169,8 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  contentful-import@10.6.3:
-    resolution: {integrity: sha512-+O+CkEEggg7bew6toxJ1qJ8DT/8fB4Ib0CusL9FOpJULkoltzclv7d/kkyobIoxnRHX1R7pYdMNh5bpUPzjx4A==}
+  contentful-import@10.6.6:
+    resolution: {integrity: sha512-P1iuuPHpuB/6dSMxqWK9ZPoP4z52TtgeKeq+Vo5UlNkHb0eO6mHpW/bWDYJhzZSycA49Wt98FcaXKCfAAUKmJQ==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -1178,8 +1178,8 @@ packages:
     resolution: {integrity: sha512-KsqIZ65q1A6IP55sxTfuAMhBTNJfgGxlVZBoV2ghBuR1LaZZyTqway5vj9KHRDl/Z1uOQQsYSiz+FayMxBXXEw==}
     engines: {node: '>=18'}
 
-  contentful-management@12.21.1:
-    resolution: {integrity: sha512-iDgKe5JU4DlscgoRub9Y/IG3q4YMungMohOd/jIFDSc1w3tt9+dXFcBaaeRzHtBTlIbvvb09ZVx3X+zjFZ+IMw==}
+  contentful-management@12.21.3:
+    resolution: {integrity: sha512-2QaTgomGO79C+Ud0ShDrgkZNSRay8SIuIKtfm4CH/MQ19SFZb+AFn4ybblIOs2cJr5Q71lNusjFCqBinJEKLqg==}
     engines: {node: '>=20'}
 
   contentful-migration@5.1.1:
@@ -1867,8 +1867,8 @@ packages:
     resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
     engines: {node: '>= 12.0.0'}
 
-  lint-staged@17.7.0:
-    resolution: {integrity: sha512-Sd6NxkMgy7tSRicpCTSUWxnE6gIdAdaZvHGqo/AVlhkosx5YbN+TGAY5Vz8qMn/4KKTceXRQidrkYd6paMybRw==}
+  lint-staged@17.7.1:
+    resolution: {integrity: sha512-JdwpDBcnWeHQY1XLVQVErxcpt5ty2s0u4gAEQ36n8GuJIa32R6w9FDg6uRJlPHt9jPigKHpM/TQkpWqkTvxj5Q==}
     engines: {node: '>=22.22.1'}
     hasBin: true
 
@@ -1921,9 +1921,6 @@ packages:
 
   lodash-es@4.18.1:
     resolution: {integrity: sha512-J8xewKD/Gk22OZbhpOVSwcs60zhd95ESDwezOFuA3/099925PdHJ7OFHNTGtajL3AlZkykD32HykiMo+BIBI8A==}
-
-  lodash.clonedeep@4.5.0:
-    resolution: {integrity: sha512-H5ZhCF25riFd9uB5UCkVKo61m3S/xZk1x4wA6yp/L3RFP6Z/eHH1ymQcGLo7J3GMPfm0V/7m1tryHuGVxpqEBQ==}
 
   lodash.deburr@4.1.0:
     resolution: {integrity: sha512-m/M1U1f3ddMCs6Hq2tAsYThTBDaAKFDX3dwDo97GEYzamXi9SqUpjWi/Rrj/gf3X2n8ktwgZrlP1z6E3v/IExQ==}
@@ -3786,12 +3783,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  contentful-batch-libs@9.7.0:
+  contentful-batch-libs@13.0.1:
     dependencies:
-      date-fns: 2.30.0
+      date-fns: 4.4.0
       figures: 3.2.0
       https-proxy-agent: 7.0.6
-      lodash.clonedeep: 4.5.0
       uuid: 14.0.3
     transitivePeerDependencies:
       - supports-color
@@ -3811,8 +3807,8 @@ snapshots:
       contentful-batch-libs: 12.0.2
       contentful-collection: 0.0.4
       contentful-export: 8.5.1
-      contentful-import: 10.6.3
-      contentful-management: 12.21.1
+      contentful-import: 10.6.6
+      contentful-management: 12.21.3
       contentful-migration: 5.1.1(@types/node@25.6.0)(enquirer@2.4.1)
       emojic: 1.1.19
       execa: 5.1.1
@@ -3858,7 +3854,7 @@ snapshots:
       cli-table3: 0.6.5
       contentful: 11.12.10
       contentful-batch-libs: 12.0.2
-      contentful-management: 12.21.1
+      contentful-management: 12.21.3
       date-fns: 4.4.0
       figures: 3.2.0
       jsonwebtoken: 9.0.3
@@ -3874,13 +3870,13 @@ snapshots:
       - zen-observable
       - zenObservable
 
-  contentful-import@10.6.3:
+  contentful-import@10.6.6:
     dependencies:
       '@discoveryjs/json-ext': 0.6.3
       bluebird: 3.7.2
       cli-table3: 0.6.5
-      contentful-batch-libs: 9.7.0
-      contentful-management: 12.21.1
+      contentful-batch-libs: 13.0.1
+      contentful-management: 12.21.3
       date-fns: 4.4.0
       joi: 18.3.2
       listr: 0.14.3
@@ -3906,7 +3902,7 @@ snapshots:
       - debug
       - supports-color
 
-  contentful-management@12.21.1:
+  contentful-management@12.21.3:
     dependencies:
       '@contentful/rich-text-types': 17.2.7
       axios: 1.22.0
@@ -3926,7 +3922,7 @@ snapshots:
       callsites: 3.1.0
       cardinal: 2.1.1
       chalk: 4.1.2
-      contentful-management: 12.21.1
+      contentful-management: 12.21.3
       didyoumean2: 7.0.4
       https-proxy-agent: 5.0.1
       inquirer: 8.2.7(@types/node@25.6.0)
@@ -4632,7 +4628,7 @@ snapshots:
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
 
-  lint-staged@17.7.0:
+  lint-staged@17.7.1:
     dependencies:
       picomatch: 4.0.7
       string-argv: 0.4.0
@@ -4714,8 +4710,6 @@ snapshots:
       p-locate: 6.0.0
 
   lodash-es@4.18.1: {}
-
-  lodash.clonedeep@4.5.0: {}
 
   lodash.deburr@4.1.0: {}
 
