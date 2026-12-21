@@ -19,8 +19,8 @@ importers:
         specifier: ^17.2.2
         version: 17.2.2
       '@jungvonmatt/contentful-config':
-        specifier: ^5.0.1
-        version: 5.0.1(dotenv@17.4.2)(magicast@0.5.5)
+        specifier: ^6.0.0
+        version: 6.0.0(dotenv@17.4.2)(magicast@0.5.5)
       ascii-tree:
         specifier: ^0.3.0
         version: 0.3.0
@@ -153,10 +153,6 @@ packages:
     resolution: {integrity: sha512-zld6TSuRs+ipJ4eA1a37iPoAXXOKhaTeJdVjCltrRQ3acHfB4EfLrsdZI3qFz5fCaPzeaCwnRLEt5ykxI5KAgQ==}
     engines: {node: '>=20.0.0'}
 
-  '@contentful/rich-text-types@16.8.5':
-    resolution: {integrity: sha512-q18RJuJCOuYveGiCIjE5xLCQc5lZ3L2Qgxrlg/H2YEobDFqdtmklazRi1XwEWaK3tMg6yVXBzKKkQfLB4qW14A==}
-    engines: {node: '>=6.0.0'}
-
   '@contentful/rich-text-types@17.2.7':
     resolution: {integrity: sha512-aIdozk8vk5gsYcallOrwEiL6+GSlMXZorDOmiVELfpbVaXMJPJPlf2CBw3LUzviAqCw0UPQcKHHCwG7SdY7u5w==}
     engines: {node: '>=20.0.0'}
@@ -220,8 +216,12 @@ packages:
   '@jungvonmatt/config-loader@0.6.4':
     resolution: {integrity: sha512-E+oj46l8WMaKSSlVPs0DltvE9NK4pXO3ocXTvE8AhFktowODgb7bJFJKii1vH2GjxpGm5Y0lfqKw2+gSpwd2qA==}
 
-  '@jungvonmatt/contentful-config@5.0.1':
-    resolution: {integrity: sha512-1AeiWf6ufCXOocIOMjFC/etmUXHp/iEPPHmwj2AbRmrVaucdRkmH1NHK+ayShCnLMtc5MEtKc5m1CX/dcmxvhw==}
+  '@jungvonmatt/contentful-client@6.0.0':
+    resolution: {integrity: sha512-Z4c1/KjVrJ5PV9v9immAfVLkgC3TCHzr0gy8zAsWQFCSzG9XB/YbYDQZC/XsNUB92Uiu/avNGe9xeEKdMM7qew==}
+    engines: {node: '>=22'}
+
+  '@jungvonmatt/contentful-config@6.0.0':
+    resolution: {integrity: sha512-bcMFasqViSX1JKB5lpLUbXJjGY0/ZXFYMLuhmxkRML2IJkqFwyNZOFxjdfggYb9xfoRNaF7lU5QGSegNhRIuhw==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -1174,10 +1174,6 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  contentful-management@11.76.0:
-    resolution: {integrity: sha512-KsqIZ65q1A6IP55sxTfuAMhBTNJfgGxlVZBoV2ghBuR1LaZZyTqway5vj9KHRDl/Z1uOQQsYSiz+FayMxBXXEw==}
-    engines: {node: '>=18'}
-
   contentful-management@12.21.3:
     resolution: {integrity: sha512-2QaTgomGO79C+Ud0ShDrgkZNSRay8SIuIKtfm4CH/MQ19SFZb+AFn4ybblIOs2cJr5Q71lNusjFCqBinJEKLqg==}
     engines: {node: '>=20'}
@@ -1194,10 +1190,6 @@ packages:
   contentful-sdk-core@10.0.0:
     resolution: {integrity: sha512-4uNgDmAWYqvjQpc/nNQ2GkY/DuyFBivcoPPFFqvT9pWyQqLgxb46gTKdk5sc3YxjLv5tLSDKksRG/OC1uRbktw==}
     engines: {node: '>=22'}
-
-  contentful-sdk-core@9.4.5:
-    resolution: {integrity: sha512-8eGTMO11LXFAiosaiV38bjvW6cjoQFtNE38pNtVilZTXpmGFinClljihH0eriv11Ispd4q82TqtsXMJPYD/C+A==}
-    engines: {node: '>=18'}
 
   contentful@11.12.10:
     resolution: {integrity: sha512-/fUK6ySEZzLhiKFuUAxO7sFXxZeuEGKmhKQFdV/Iikm430up8v85PAkyi1N/dYTBS3l+yww9bfNssWHljExn+g==}
@@ -1526,10 +1518,6 @@ packages:
   get-stream@6.0.1:
     resolution: {integrity: sha512-ts6Wi+2j3jQjqi70w5AlN8DFnkSwC+MqmxEzdEALB2qXZYV3X/b1CTfgPLGJNMeAWxdPfU8FO1ms3NUfaHCPYg==}
     engines: {node: '>=10'}
-
-  globals@15.15.0:
-    resolution: {integrity: sha512-7ACyT3wmyp3I61S4fG682L0VA2RGD9otkqGJIwNUMF1SWUombIIk+af1unuDYgMm082aHYwD+mzJvv9Iu8dsgg==}
-    engines: {node: '>=18'}
 
   globals@17.15.0:
     resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
@@ -2976,8 +2964,6 @@ snapshots:
     dependencies:
       '@contentful/rich-text-types': 17.2.7
 
-  '@contentful/rich-text-types@16.8.5': {}
-
   '@contentful/rich-text-types@17.2.7': {}
 
   '@discoveryjs/json-ext@0.6.3': {}
@@ -3060,14 +3046,21 @@ snapshots:
       - giget
       - magicast
 
-  '@jungvonmatt/contentful-config@5.0.1(dotenv@17.4.2)(magicast@0.5.5)':
+  '@jungvonmatt/contentful-client@6.0.0':
+    dependencies:
+      contentful: 11.12.10
+      contentful-management: 12.21.3
+    transitivePeerDependencies:
+      - debug
+      - supports-color
+
+  '@jungvonmatt/contentful-config@6.0.0(dotenv@17.4.2)(magicast@0.5.5)':
     dependencies:
       '@jungvonmatt/config-loader': 0.6.4(dotenv@17.4.2)(magicast@0.5.5)
-      contentful-management: 11.76.0
+      '@jungvonmatt/contentful-client': 6.0.0
       node-homedir: 2.0.0
       package-up: 5.0.0
       pathe: 2.0.3
-      type-fest: 4.41.0
     transitivePeerDependencies:
       - debug
       - dotenv
@@ -3891,17 +3884,6 @@ snapshots:
       - zen-observable
       - zenObservable
 
-  contentful-management@11.76.0:
-    dependencies:
-      '@contentful/rich-text-types': 16.8.5
-      axios: 1.22.0
-      contentful-sdk-core: 9.4.5
-      fast-copy: 3.1.0
-      globals: 15.15.0
-    transitivePeerDependencies:
-      - debug
-      - supports-color
-
   contentful-management@12.21.3:
     dependencies:
       '@contentful/rich-text-types': 17.2.7
@@ -3944,15 +3926,6 @@ snapshots:
       fast-copy: 3.1.0
 
   contentful-sdk-core@10.0.0:
-    dependencies:
-      fast-copy: 3.1.0
-      lodash: 4.18.1
-      process: 0.11.10
-      qs: 6.17.1
-    optionalDependencies:
-      '@rollup/rollup-linux-x64-gnu': 4.70.0
-
-  contentful-sdk-core@9.4.5:
     dependencies:
       fast-copy: 3.1.0
       lodash: 4.18.1
@@ -4272,8 +4245,6 @@ snapshots:
       es-object-atoms: 1.1.2
 
   get-stream@6.0.1: {}
-
-  globals@15.15.0: {}
 
   globals@17.15.0: {}
 

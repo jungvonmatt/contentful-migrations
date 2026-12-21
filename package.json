@@ -38,7 +38,7 @@
   },
   "dependencies": {
     "@contentful/rich-text-plain-text-renderer": "^17.2.2",
-    "@jungvonmatt/contentful-config": "^5.0.1",
+    "@jungvonmatt/contentful-config": "^6.0.0",
     "ascii-tree": "^0.3.0",
     "cli-progress": "^3.12.0",
     "commander": "^14.0.3",
